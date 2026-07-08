@@ -1,0 +1,6 @@
+{
+  "name": "Global Dental Clinic & Implant Centre",
+  "description": "Premium modern dental clinic and implant center website featuring interactive appointment booking, services portfolio, testimonials, and contact details for Ranchi's top-rated dental care.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
